@@ -1,0 +1,15 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"biblioplus-desc": "PubMed تے ISBN ڈیٹا بیس توں حوالے خودکار گھندی ہے",
+	"biblioplus-doi-tooltip": "ناشر توں مضمون ݙیکھو یا گھنو",
+	"biblioplus-pmid-tooltip": "ناشر توں مضمون ݙیکھو یا گھنو (جے دستیاب ہووے)",
+	"biblioplus-isbn-tooltip": "isbndb.org تے کتاب ڄاݨکاری",
+	"biblioplus-medline-abstracts": "سارے Medline خلاصے:",
+	"biblioplus-pubmed-abstracts": "PubMed تے سارے خلاصے",
+	"biblioplus-hubmed-abstracts": "HubMed تے سارے خلاصے",
+	"biblioplus-vkey-title": "کتابیات ڈیٹا بیس دا لنک"
+}
